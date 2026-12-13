@@ -822,3 +822,6 @@ module.exports = {
         },
     },
 };
+
+// Karyoflow theme
+module.exports.themes = require('./karyoflow-theme.js');
